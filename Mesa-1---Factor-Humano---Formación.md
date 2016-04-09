@@ -1,15 +1,12 @@
 Compilación de Matrices FODA construidas el miércoles 06 de Abril de 2016 
 Mesa 1 – Factor Humano: Formación en Tecnologías Libres
 
-
-
 Integrantes:
 
-
-
 Matriz Foda
-
+***
 Fortalezas:
+
 1. Laboratorios Disponibles para los procesos de formación. (UT Carabobo, Faces, Facyt, Cbit)
 2. Academia De Pyton por parte e los amigos de suset.
 3. AutoFormaciónTL
@@ -18,7 +15,8 @@ Fortalezas:
 6. Contenidos Programáticos ya establecidos.
 7. Experiencia.
 
-Debilidades
+Debilidades:
+
 1. No Poseemos Recursos
 2. Falta De Formación Técnica
 3. Nos ha costado Pasar De Las Propuestas A La Acción
@@ -27,12 +25,14 @@ Debilidades
 6. Prosecución En Los Proyectos
 7. Falta De Seguimiento Y Control
 
-Oportunidades: 
+Oportunidades:
+
 1. Tenemos Espacios Ya Migrados
 2. Ley De Infogobierno Y Marco Jurídico
 3. Agenda Común E Integración
 
-Amenazas
+Amenazas:
+
 1. Desconocimiento De Las Leyes
 2. Invisibilización
 3. Excases De Personas Preparadas
@@ -40,9 +40,8 @@ Amenazas
 5. Curriculum Desactualizados
 6. Resistencia Al Cambio
 
+Propuestas:
 
-
-Propuestas
 1. Rotación De los Encuentros para mantener la agenda común. 
 2. Crear Grupo Telegram para mantenernos informados de los avances en migración en las empresas.
 3. Formación en Ingeniería De Software

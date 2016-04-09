@@ -4,6 +4,6 @@ Mesas de Trabajo
 
  [[Mesa 1 Factor Humano Formación]] 
 
-Mesa 2 - Factor Tecnico < Migración Sistemas y Equipos
+[[Mesa 2 - Factor Tecnico < Migración Sistemas y Equipos]]
 
 

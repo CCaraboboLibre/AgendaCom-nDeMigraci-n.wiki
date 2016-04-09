@@ -2,8 +2,8 @@ Bienvenid@s a nuestra wiki! para la construcción de la Agenda Común de Migraci
 
 Mesas de Trabajo
 
- [[Mesa 1 Factor Humano Formación]] 
+ [[Mesa 1 - Factor Humano: Formación]] 
 
-[[Mesa 2 - Factor Tecnico < Migración Sistemas y Equipos]]
+ [[Mesa 2 - Factor Tecnico: Migración, Sistemas y Equipos]]
 
 
